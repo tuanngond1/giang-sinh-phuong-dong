@@ -17,7 +17,7 @@ window.CONFIG = {
   /* Đường link bảng xếp hạng (để trống thì dùng bảng trên máy).
      Cách lấy đường link: xem file HUONG-DAN-TRIEN-KHAI.md, bước 1 đến bước 4.
      Dán vào giữa hai dấu ngoặc kép, đường link kết thúc bằng /exec */
-  LEADERBOARD_URL: "",
+  LEADERBOARD_URL: "https://script.google.com/macros/s/AKfycbyrjLttJL-TlkkrUbwD6h1CNZnpu_59eJ095rzj1DCKA46m1Ub_bhcE7cPor60-GVOZGg/exec",
 
   /* Chế độ thử nghiệm.
      openStairs: true  = cho lên phòng Hiệu trưởng ngay để xem thử cảnh.
